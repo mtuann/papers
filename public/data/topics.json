@@ -3,60 +3,60 @@
   "key": "llm_serving",
   "title": "LLM Serving",
   "about": "Systems for serving large language models: request scheduling and SLOs, KV-cache and in-context caching, speculative decoding, disaggregated prefill/decode, and RAG / compound-AI serving.",
-  "count": 7407,
-  "with_code": 797,
-  "new_30d": 1151,
+  "count": 7517,
+  "with_code": 803,
+  "new_30d": 1090,
   "repo": "mtuann/llm-serving-papers",
-  "updated": "2026-12-02"
+  "updated": "2026-12-07"
  },
  {
   "key": "rag",
   "title": "RAG",
   "about": "Retrieval-augmented generation: retrievers and indexes for LLMs, RAG pipelines, GraphRAG, agentic and multimodal RAG, evaluation, robustness and security.",
-  "count": 23620,
-  "with_code": 1406,
-  "new_30d": 1747,
+  "count": 23791,
+  "with_code": 1416,
+  "new_30d": 1482,
   "repo": "mtuann/rag-papers",
-  "updated": "2026-12-02"
+  "updated": "2026-12-07"
  },
  {
   "key": "agent_cdn",
   "title": "Agent CDN",
   "about": "Content-delivery and network infrastructure for LLMs and AI agents: KV-cache and knowledge delivery networks, edge, in-network and semantic caching, web caches for agent and crawler traffic, and the agentic web.",
-  "count": 501,
+  "count": 511,
   "with_code": 25,
-  "new_30d": 78,
+  "new_30d": 65,
   "repo": "mtuann/agent-cdn-papers",
-  "updated": "2026-12-02"
+  "updated": "2026-12-07"
  },
  {
   "key": "backdoor_attack",
   "title": "Backdoor Learning",
   "about": "Backdoor (trojan) attacks on machine-learning models and defenses against them, including federated and LLM settings.",
-  "count": 4650,
+  "count": 4663,
   "with_code": 448,
-  "new_30d": 198,
+  "new_30d": 187,
   "repo": "mtuann/backdoor-ai-resources",
-  "updated": "2026-12-02"
+  "updated": "2026-12-07"
  },
  {
   "key": "unlearning",
   "title": "Machine Unlearning",
   "about": "Removing the influence of specific data from trained models: exact and approximate unlearning, evaluation and LLM unlearning.",
-  "count": 3933,
-  "with_code": 373,
-  "new_30d": 234,
+  "count": 3953,
+  "with_code": 376,
+  "new_30d": 223,
   "repo": "mtuann/machine-unlearning-papers",
-  "updated": "2026-12-02"
+  "updated": "2026-12-07"
  },
  {
   "key": "federated",
   "title": "Federated Learning",
   "about": "Training models across many clients without sharing raw data: optimization, heterogeneity, privacy, robustness and systems.",
-  "count": 39298,
+  "count": 39403,
   "with_code": 1138,
-  "new_30d": 1786,
+  "new_30d": 1642,
   "repo": "mtuann/federated-learning-updated-papers",
-  "updated": "2026-12-02"
+  "updated": "2026-12-07"
  }
 ]
